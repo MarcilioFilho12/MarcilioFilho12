@@ -28,6 +28,8 @@ Sou **cofundador da [Lemar](https://www.levimp.com.br/lemar/)**, empresa de solu
 
 ## 03 / Projetos em destaque
 
+<a href="https://marciliofilho12.github.io/cobrinha-motion/"><img src="profile/snake-demo.svg" alt="Cobrinha Motion animada — clique para jogar" width="100%"/></a>
+
 <div align="center">
 <img src="profile/project-guerra-ninja.svg" alt="Guerra Ninja — jogo web em JavaScript" width="49%"/>
 <img src="profile/project-costao-sul.svg" alt="Costão Sul Imóveis — CRM e site imobiliário" width="49%"/>

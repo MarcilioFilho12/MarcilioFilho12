@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="196" viewBox="0 0 444 196" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1D3A"/><stop offset="1" stop-color="#071228"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FBC21B"/><stop offset="1" stop-color="#FFD95E"/></linearGradient></defs>
+<rect width="444" height="196" rx="18" fill="url(#bg)"/>
+<text x="362" y="58" text-anchor="end" font-size="34" font-weight="800" fill="#FBC21B" opacity="0.28" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">03</text>
+<rect x="28" y="30" width="34" height="4" fill="#FBC21B"/>
+<text x="28" y="76" font-size="24" font-weight="800" fill="#FFFFFF" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Lemar</text>
+<text x="28" y="104" font-size="14.5" fill="#B8C4D8" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Minha empresa de soluções tecnológicas:</text>
+<text x="28" y="126" font-size="14.5" fill="#B8C4D8" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">IA, sites e sistemas que vendem.</text>
+<rect x="28" y="140" width="44" height="32" rx="16" fill="none" stroke="#FBC21B" stroke-opacity="0.65"/><text x="50.0" y="161" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">IA</text>
+<rect x="80" y="140" width="69" height="32" rx="16" fill="none" stroke="#FBC21B" stroke-opacity="0.65"/><text x="114.5" y="161" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Sites</text>
+<rect x="157" y="140" width="93" height="32" rx="16" fill="none" stroke="#FBC21B" stroke-opacity="0.65"/><text x="203.5" y="161" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Sistemas</text>
+<polygon points="330,118.0 397.2,109.68 386.32,113.84 335.76,122.16" fill="#FBC21B" opacity="0.50"></polygon>
+<polygon points="330,128.88 387.6,120.56 376.72,124.72 335.76,133.04" fill="#FFFFFF" opacity="0.42"></polygon>
+<polygon points="330,139.76 378.0,131.44 367.12,135.6 335.76,143.92" fill="#FBC21B" opacity="0.35"></polygon>
+<polygon points="330,150.64 368.4,142.32 357.52,146.48 335.76,154.79999999999998" fill="#FFFFFF" opacity="0.28"></polygon>
+<polygon points="330,161.52 358.8,153.20000000000002 347.92,157.36 335.76,165.68" fill="#FBC21B" opacity="0.20"></polygon>
+<polygon points="330,172.4 352.4,166.64000000000001 346.64,170.48000000000002 334.48,175.92000000000002" fill="#871B2A" opacity="0.47"/>
+</svg>

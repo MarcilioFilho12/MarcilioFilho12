@@ -35,6 +35,7 @@ Sou **cofundador da [Lemar](https://www.levimp.com.br/lemar/)**, empresa de solu
 <img src="profile/project-tangi.svg" alt="Tangi — site oficial do artista" width="49%"/>
 <img src="profile/project-voz-da-familia.svg" alt="Voz da Família — portal de notícias" width="49%"/>
 <img src="profile/project-total-vending.svg" alt="Total Vending — tráfego pago e criativos" width="49%"/>
+<a href="https://marciliofilho12.github.io/cobrinha-motion/"><img src="profile/project-cobrinha-motion.svg" alt="Cobrinha Motion — snake com motion suave e 60 FPS, clique para jogar" width="49%"/></a>
 </div>
 
 - 🥷 **Guerra Ninja** — jogo web em destaque aqui no GitHub: gameplay, lógica e interface em JavaScript
